@@ -4,7 +4,7 @@
 
 A curated list of research papers on AI/ML applications in pharmacometrics and clinical pharmacology, regularly updated.
 
-**Last Updated**: 2026-12-06
+**Last Updated**: 2026-12-13
 
 ---
 ## Table of Contents
@@ -885,6 +885,11 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Methodology: Deep learning, Supervised learning, Unsupervised learning
 	- Published: 2026Aug
 	- Summary: AI-based pathomic biomarkers from whole-slide histopathology images predict HCC progression and stratify tumour microenvironment via GPC3-linked features in a preclinical model.
+
+- **[Reinforcement learning-driven optimization of R-CHOP scheduling in a mechanistic tumor-immune-hematopoietic model of DLBCL.](https://pubmed.ncbi.nlm.nih.gov/43154326/)**
+	- Methodology: Reinforcement learning, Hybrid mechanistic–ML models
+	- Published: 2026Dec08
+	- Summary: RL-based Q-learning agent optimizes R-CHOP scheduling within a mechanistic ODE tumor-immune-hematopoietic model of DLBCL to minimize residual tumor burden under safety constraints.
 
 ## Dose selection / optimization
 
@@ -2163,6 +2168,16 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Methodology: Supervised learning, Ensemble learning, Feature selection, Model selection
 	- Published: 2026Dec01
 	- Summary: Compares allometric scaling exponents for mAb PK prediction with ML-based approaches using repeated cross-validation to improve human PK parameter predictions prior to FIH studies.
+
+- **[FormulationSEDDS: one-stop physiology-based artificial intelligence framework for self-emulsifying drug delivery systems.](https://pubmed.ncbi.nlm.nih.gov/43160606/)**
+	- Methodology: Supervised learning, Hybrid mechanistic–ML models, Neural networks, Ensemble learning
+	- Published: 2026Dec09
+	- Summary: AI/PBPK platform predicts drug solubility, bioperformance metrics, and in vivo PK for SEDDS formulations, integrating ML models with mechanistic PBPK modeling.
+
+- **[Reinforcement learning-driven optimization of R-CHOP scheduling in a mechanistic tumor-immune-hematopoietic model of DLBCL.](https://pubmed.ncbi.nlm.nih.gov/43154326/)**
+	- Methodology: Reinforcement learning, Hybrid mechanistic–ML models
+	- Published: 2026Dec08
+	- Summary: RL-based Q-learning agent optimizes R-CHOP scheduling within a mechanistic ODE tumor-immune-hematopoietic model of DLBCL to minimize residual tumor burden under safety constraints.
 
 ## Drug repurposing
 
@@ -5343,6 +5358,31 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Published: 2026Nov22
 	- Summary: XGBoost with ECFP6 fingerprints and SHAP analysis is used to screen chemical libraries for novel HDAC1 inhibitor candidates, validated by molecular docking and MD simulations.
 
+- **[Predictive modeling of clinical immunogenicity in the early stages of drug development.](https://pubmed.ncbi.nlm.nih.gov/43162156/)**
+	- Methodology: Supervised learning, Hybrid mechanistic–ML models, Feature selection, LLM
+	- Published: 2026Dec31
+	- Summary: ML and QSP models are compared for predicting clinical immunogenicity (ADA incidence) of biologics, using sequence features, protein language model embeddings, and T-cell epitope content.
+
+- **[Feature-space Gaussian noise augmentation improves therapeutic peptide identification with XGBoost.](https://pubmed.ncbi.nlm.nih.gov/43147435/)**
+	- Methodology: Supervised learning, Tree-based models, Ensemble learning, Feature selection
+	- Published: 2026Dec07
+	- Summary: iTP-AGN-XGB uses Gaussian noise augmentation in feature space with XGBoost to improve therapeutic peptide identification across multiple peptide classification tasks.
+
+- **[Novel Molecular Descriptors for ADME Prediction in Beyond Rule of Five Chemical Space.](https://pubmed.ncbi.nlm.nih.gov/43124849/)**
+	- Methodology: Supervised learning, Feature selection, Hybrid mechanistic–ML models
+	- Published: 2026Dec07
+	- Summary: Novel molecular descriptors for bRo5 chemical space are developed and integrated into ML models predicting ADME endpoints, improving HTPK simulations for PROTACs.
+
+- **[Machine learning-assisted prioritization of candidate quality markers for Shaoyao-Gancao Tang and exploratory QbD-informed localization of process-related quality risks.](https://pubmed.ncbi.nlm.nih.gov/43160456/)**
+	- Methodology: Supervised learning, Feature selection, Explainable AI, Tree-based models
+	- Published: 2026Dec09
+	- Summary: ML methods are used to prioritize candidate quality markers for a Chinese herbal formula (SGT) relevant to analgesic activity, combined with QbD to identify process-related quality risks.
+
+- **[Reinforcement learning-driven optimization of R-CHOP scheduling in a mechanistic tumor-immune-hematopoietic model of DLBCL.](https://pubmed.ncbi.nlm.nih.gov/43154326/)**
+	- Methodology: Reinforcement learning, Hybrid mechanistic–ML models
+	- Published: 2026Dec08
+	- Summary: RL-based Q-learning agent optimizes R-CHOP scheduling within a mechanistic ODE tumor-immune-hematopoietic model of DLBCL to minimize residual tumor burden under safety constraints.
+
 ## Endpoint / biomarker assessment
 
 - **[Analyzing patient perspectives with large language models: a cross-sectional study of sentiment and thematic classification on exception from informed consent.](https://pubmed.ncbi.nlm.nih.gov/39979559/)**
@@ -5835,6 +5875,16 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Published: 2026Nov23
 	- Summary: Validates FGF-21 and GDF-15 as diagnostic biomarkers in mitochondrial diseases using SHAP-interpreted ML modeling alongside ROC analysis and mixed-effects models.
 
+- **[Machine Learning-Assisted Chromogen-Mediated Ratiometric Upconversion Luminescence for Background-Free Smartphone Point-of-Care Monitoring of Voriconazole.](https://pubmed.ncbi.nlm.nih.gov/43164106/)**
+	- Methodology: Deep learning, Neural networks, Supervised learning
+	- Published: 2026Dec10
+	- Summary: CNN-assisted smartphone reader classifies VCZ concentrations from ratiometric upconversion luminescence signals for point-of-care therapeutic drug monitoring in serum.
+
+- **[Machine learning-assisted prioritization of candidate quality markers for Shaoyao-Gancao Tang and exploratory QbD-informed localization of process-related quality risks.](https://pubmed.ncbi.nlm.nih.gov/43160456/)**
+	- Methodology: Supervised learning, Feature selection, Explainable AI, Tree-based models
+	- Published: 2026Dec09
+	- Summary: ML methods are used to prioritize candidate quality markers for a Chinese herbal formula (SGT) relevant to analgesic activity, combined with QbD to identify process-related quality risks.
+
 ## Enrichment design
 
 - **[Computational design of clinical trials using a combination of simulation and the genetic algorithm.](https://pubmed.ncbi.nlm.nih.gov/36793239/)**
@@ -6202,6 +6252,10 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 - **[Correction: Beyond Algorithms: Machine Learning and Clinical Determinants of Voriconazole Plasma Levels in Therapeutic Drug Monitoring.](https://pubmed.ncbi.nlm.nih.gov/43000509/)**
 	- Published: 2026Nov08
 	- Summary: Correction notice for a paper on ML and clinical determinants of voriconazole plasma levels in TDM; no new content to classify.
+
+- **[Enhancement of the differentiation of dental pulp stem cells by spirulina-synthesized silver nanoparticles: An in vitro study.](https://pubmed.ncbi.nlm.nih.gov/43146748/)**
+	- Published: 2026Dec07
+	- Summary: This in vitro study investigates spirulina-synthesized silver nanoparticles for enhancing dental pulp stem cell differentiation; no AI/ML methods are used.
 
 ## Outcome prediction
 
@@ -7125,6 +7179,16 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Published: 2026Dec
 	- Summary: ML models predict candesartan treatment response in migraine prophylaxis using baseline clinical data and serum drug concentrations, evaluated via ROC AUC on held-out test sets.
 
+- **[FormulationSEDDS: one-stop physiology-based artificial intelligence framework for self-emulsifying drug delivery systems.](https://pubmed.ncbi.nlm.nih.gov/43160606/)**
+	- Methodology: Supervised learning, Hybrid mechanistic–ML models, Neural networks, Ensemble learning
+	- Published: 2026Dec09
+	- Summary: AI/PBPK platform predicts drug solubility, bioperformance metrics, and in vivo PK for SEDDS formulations, integrating ML models with mechanistic PBPK modeling.
+
+- **[Predictive modeling of clinical immunogenicity in the early stages of drug development.](https://pubmed.ncbi.nlm.nih.gov/43162156/)**
+	- Methodology: Supervised learning, Hybrid mechanistic–ML models, Feature selection, LLM
+	- Published: 2026Dec31
+	- Summary: ML and QSP models are compared for predicting clinical immunogenicity (ADA incidence) of biologics, using sequence features, protein language model embeddings, and T-cell epitope content.
+
 ## Patient risk stratification / management
 
 - **[Computer-aided diagnosis of prostate cancer in the peripheral zone using multiparametric MRI.](https://pubmed.ncbi.nlm.nih.gov/22640958/)**
@@ -7937,6 +8001,11 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Methodology: Reinforcement learning, Deep learning, Hybrid mechanistic–ML models
 	- Published: 2026Nov
 	- Summary: DDQN-based deep reinforcement learning optimizes multi-drug chemotherapy schedules within a mechanistic PK/PD model to minimize tumor burden while maintaining toxicity safety constraints.
+
+- **[Reinforcement learning-driven optimization of R-CHOP scheduling in a mechanistic tumor-immune-hematopoietic model of DLBCL.](https://pubmed.ncbi.nlm.nih.gov/43154326/)**
+	- Methodology: Reinforcement learning, Hybrid mechanistic–ML models
+	- Published: 2026Dec08
+	- Summary: RL-based Q-learning agent optimizes R-CHOP scheduling within a mechanistic ODE tumor-immune-hematopoietic model of DLBCL to minimize residual tumor burden under safety constraints.
 
 ## Pharmacokinetic modeling
 
@@ -10682,6 +10751,26 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Published: 2026Dec01
 	- Summary: Compares allometric scaling exponents for mAb PK prediction with ML-based approaches using repeated cross-validation to improve human PK parameter predictions prior to FIH studies.
 
+- **[FormulationSEDDS: one-stop physiology-based artificial intelligence framework for self-emulsifying drug delivery systems.](https://pubmed.ncbi.nlm.nih.gov/43160606/)**
+	- Methodology: Supervised learning, Hybrid mechanistic–ML models, Neural networks, Ensemble learning
+	- Published: 2026Dec09
+	- Summary: AI/PBPK platform predicts drug solubility, bioperformance metrics, and in vivo PK for SEDDS formulations, integrating ML models with mechanistic PBPK modeling.
+
+- **[Predictive modeling of clinical immunogenicity in the early stages of drug development.](https://pubmed.ncbi.nlm.nih.gov/43162156/)**
+	- Methodology: Supervised learning, Hybrid mechanistic–ML models, Feature selection, LLM
+	- Published: 2026Dec31
+	- Summary: ML and QSP models are compared for predicting clinical immunogenicity (ADA incidence) of biologics, using sequence features, protein language model embeddings, and T-cell epitope content.
+
+- **[Novel Molecular Descriptors for ADME Prediction in Beyond Rule of Five Chemical Space.](https://pubmed.ncbi.nlm.nih.gov/43124849/)**
+	- Methodology: Supervised learning, Feature selection, Hybrid mechanistic–ML models
+	- Published: 2026Dec07
+	- Summary: Novel molecular descriptors for bRo5 chemical space are developed and integrated into ML models predicting ADME endpoints, improving HTPK simulations for PROTACs.
+
+- **[Reinforcement learning-driven optimization of R-CHOP scheduling in a mechanistic tumor-immune-hematopoietic model of DLBCL.](https://pubmed.ncbi.nlm.nih.gov/43154326/)**
+	- Methodology: Reinforcement learning, Hybrid mechanistic–ML models
+	- Published: 2026Dec08
+	- Summary: RL-based Q-learning agent optimizes R-CHOP scheduling within a mechanistic ODE tumor-immune-hematopoietic model of DLBCL to minimize residual tumor burden under safety constraints.
+
 ## Postmarketing surveillance
 
 - **[PharmBERT: a domain-specific BERT model for drug labels.](https://pubmed.ncbi.nlm.nih.gov/37317617/)**
@@ -11714,6 +11803,16 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Published: 2026Dec
 	- Summary: ML models predict candesartan treatment response in migraine prophylaxis using baseline clinical data and serum drug concentrations, evaluated via ROC AUC on held-out test sets.
 
+- **[Machine Learning-Assisted Chromogen-Mediated Ratiometric Upconversion Luminescence for Background-Free Smartphone Point-of-Care Monitoring of Voriconazole.](https://pubmed.ncbi.nlm.nih.gov/43164106/)**
+	- Methodology: Deep learning, Neural networks, Supervised learning
+	- Published: 2026Dec10
+	- Summary: CNN-assisted smartphone reader classifies VCZ concentrations from ratiometric upconversion luminescence signals for point-of-care therapeutic drug monitoring in serum.
+
+- **[Reinforcement learning-driven optimization of R-CHOP scheduling in a mechanistic tumor-immune-hematopoietic model of DLBCL.](https://pubmed.ncbi.nlm.nih.gov/43154326/)**
+	- Methodology: Reinforcement learning, Hybrid mechanistic–ML models
+	- Published: 2026Dec08
+	- Summary: RL-based Q-learning agent optimizes R-CHOP scheduling within a mechanistic ODE tumor-immune-hematopoietic model of DLBCL to minimize residual tumor burden under safety constraints.
+
 ## RWD phenotyping
 
 - **[Boosting drug named entity recognition using an aggregate classifier.](https://pubmed.ncbi.nlm.nih.gov/26116947/)**
@@ -11942,6 +12041,11 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Published: 2026Nov25
 	- Summary: Reviews AI methods (Designer, Connector, Predictor roles) for PROTAC cancer drug discovery, covering candidate generation, ternary-complex modelling, and property prediction linked to experimental validation.
 
+- **[AI-assisted multi-component natural medicine delivery systems for cancer therapy: combination advantages, delivery improvement, and clinical potential.](https://pubmed.ncbi.nlm.nih.gov/43172597/)**
+	- Methodology: Supervised learning, Deep learning, Neural networks, Hybrid mechanistic–ML models
+	- Published: 2026Dec11
+	- Summary: Review of AI methods for selecting, optimizing, and delivering multi-component natural medicine combinations for cancer therapy, covering synergy prediction, toxicity, ratio optimization, and PK/biodistribution modeling.
+
 - **[AI-driven drug discovery for membrane transporters: Integrating conformational dynamics, generative modeling, and biophysical validation.](https://pubmed.ncbi.nlm.nih.gov/43132279/)**
 	- Methodology: Deep learning, Neural networks, Hybrid mechanistic–ML models, Surrogate modeling, LLM
 	- Published: 2026Dec03
@@ -12161,6 +12265,11 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 - **[Antimicrobial peptides and proteins: Mechanism of action and therapeutic potential.](https://pubmed.ncbi.nlm.nih.gov/41581931/)**
 	- Published: 2026
 	- Summary: This review discusses antimicrobial peptides and proteins as therapeutic solutions, briefly mentioning AI-based computational tools for peptide prediction and AMP discovery.
+
+- **[Antimicrobial peptides in combination with antibiotics for multidrug-resistant bacteria: critical evaluation of benefits, challenges, machine learning approaches, and clinical progress.](https://pubmed.ncbi.nlm.nih.gov/43170510/)**
+	- Methodology: Supervised learning, Deep learning, Neural networks
+	- Published: 2026Dec11
+	- Summary: Review of AMP-antibiotic combinations against MDR bacteria, including ML approaches for AMP discovery, activity/toxicity prediction, and de novo peptide design.
 
 - **[Antimicrobial peptides: Bioinformatic advances and translational therapeutics to combat antibiotic resistance.](https://pubmed.ncbi.nlm.nih.gov/41581929/)**
 	- Methodology: Deep learning, Supervised learning
@@ -12504,6 +12613,11 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Published: 2025May
 	- Summary: This review paper surveys AI techniques for predicting inhibitors of drug-metabolizing enzymes and transporters to improve drug safety in development.
 
+- **[Artificial intelligence-assisted development of lipid-based systems for oral peptide delivery: current evidence, translational limitations, and formulation perspectives.](https://pubmed.ncbi.nlm.nih.gov/43144438/)**
+	- Methodology: Supervised learning, Deep learning, Neural networks, Explainable AI
+	- Published: 2026Dec12
+	- Summary: Review evaluating AI/ML as decision-support tools for lipid-based drug delivery systems in oral peptide delivery, assessing current evidence and translational limitations.
+
 - **[Artificial intelligence-assisted discovery of natural product geroprotectors: target prediction, aging biomarker identification, and drug repurposing.](https://pubmed.ncbi.nlm.nih.gov/43024109/)**
 	- Methodology: Supervised learning, Deep learning, Neural networks, Explainable AI, LLM
 	- Published: 2026Nov13
@@ -12690,6 +12804,11 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Methodology: Supervised learning
 	- Published: 2025Feb06
 	- Summary: This review surveys computational methods including machine learning for predicting blood-brain barrier permeability and pharmacokinetic properties in CNS drug development.
+
+- **[Computational Nuclear Oncology Toward Precision RPTs: Considerations for Pharmacokinetic Model Development and Verification, Validation and Uncertainty Quantification.](https://pubmed.ncbi.nlm.nih.gov/43167063/)**
+	- Methodology: Bayesian ML, Hybrid mechanistic–ML models
+	- Published: 2026Dec10
+	- Summary: Reviews PK model development with VVUQ for radiopharmaceutical therapies and discusses AI-augmented parameter estimation for adaptive, patient-specific RPT treatment planning.
 
 - **[Computational approaches for toxicology and Pharmacokinetic properties prediction.](https://pubmed.ncbi.nlm.nih.gov/40908375/)**
 	- Methodology: Supervised learning
@@ -12908,6 +13027,11 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Published: 2026Aug14
 	- Summary: Review of emerging therapies against free-living amoebae infections; no AI/ML methods are used or surveyed in this paper.
 
+- **[Empowering Pharmacogenomics With Artificial Intelligence and Its Significance in Personalized Medicine.](https://pubmed.ncbi.nlm.nih.gov/43169082/)**
+	- Methodology: Supervised learning, Deep learning, Neural networks, Ensemble learning, Feature selection
+	- Published: 2026
+	- Summary: Narrative review examining how AI/ML/DL tools address obstacles in pharmacogenomics implementation for personalized medicine, covering genotype-phenotype translation and therapeutic decision-making.
+
 - **[Engineered bacteriophages as precision antimicrobials against multidrug-resistant ESKAPE pathogens: molecular engineering strategies, clinical translation, and the crystallizing global regulatory landscape.](https://pubmed.ncbi.nlm.nih.gov/43010175/)**
 	- Published: 2026Dec
 	- Summary: A review of engineered bacteriophage therapeutics against MDR ESKAPE pathogens; no AI/ML methods are used or surveyed.
@@ -12979,6 +13103,11 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Methodology: Supervised learning
 	- Published: 2025
 	- Summary: This review surveys computational methods including machine learning frameworks for predicting food contaminant toxicity as alternatives to animal testing.
+
+- **[Food-derived neuroregulatory peptides from molecular mechanisms to AI-guided discovery and precision production.](https://pubmed.ncbi.nlm.nih.gov/43168055/)**
+	- Methodology: Supervised learning, Deep learning
+	- Published: 2026Dec10
+	- Summary: Review of food-derived neuroregulatory peptides proposing AI/ML integration for discovery by linking sequence, proteolytic release, physiological accessibility, and safety data.
 
 - **[Formulation Strategy of BCS-II Drugs by Coupling Mechanistic In-Vitro and Nonclinical In-Vivo Data with PBPK: Fundamentals of Absorption-Dissolution to Parameterization of Modelling and Simulation.](https://pubmed.ncbi.nlm.nih.gov/40244539/)**
 	- Methodology: Hybrid mechanistic–ML models
@@ -13077,6 +13206,10 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Methodology: Hybrid mechanistic–ML models
 	- Published: 2025
 	- Summary: Reviews how AI and digital twin technologies can advance precision GPCR-based medicine by integrating multi-omics data to create patient-specific virtual models for personalized therapies.
+
+- **[Gadolinium-based contrast agents in the environment: a comprehensive review for radiologists.](https://pubmed.ncbi.nlm.nih.gov/43173336/)**
+	- Published: 2026Dec11
+	- Summary: A comprehensive review on gadolinium-based contrast agents and their environmental impact; no AI/ML methods are used or surveyed.
 
 - **[Generalized Pharmacometric Modeling, a Novel Paradigm for Integrating Machine Learning Algorithms: A Case Study of Metabolomic Biomarkers.](https://pubmed.ncbi.nlm.nih.gov/31863460/)**
 	- Methodology: Tree-based models, Bayesian ML, Hybrid mechanistic–ML models
@@ -13452,6 +13585,11 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Published: 2022Aug
 	- Summary: This review surveys ML applications in early drug discovery, focusing on ADME property prediction and PK modeling for small molecule optimization.
 
+- **[Machine Learning, Population Pharmacokinetics, or Both? A Systematic Review of Comparative Predictive Performance for Precision Dosing.](https://pubmed.ncbi.nlm.nih.gov/43165125/)**
+	- Methodology: Supervised learning, Hybrid mechanistic–ML models, Neural networks, Ensemble learning
+	- Published: 2026Dec10
+	- Summary: Systematic review comparing predictive performance of standalone ML, conventional PopPK, and hybrid PopPK-ML approaches for model-informed precision dosing.
+
 - **[Machine Learning-Augmented Precision Dosing: Integrating Pharmacokinetic Modeling With Clinical Decision Support.](https://pubmed.ncbi.nlm.nih.gov/42902867/)**
 	- Methodology: Supervised learning, Deep learning, Hybrid mechanistic–ML models, Reinforcement learning, Neural networks, Bayesian ML, Time-series modeling, Mechanism-informed machine learning
 	- Published: 2026Nov
@@ -13780,6 +13918,11 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 	- Published: 2026Oct09
 	- Summary: Review of PROTAC technology for precision medicine, including AI/ML and computational modeling for PROTAC design, selectivity, and biomarker-guided patient stratification.
 
+- **[Paper spray ionization mass spectrometry for diagnostic applications in human health.](https://pubmed.ncbi.nlm.nih.gov/43158056/)**
+	- Methodology: Supervised learning, Unsupervised learning, Feature selection
+	- Published: 2026Dec09
+	- Summary: Review of PSI-MS for clinical diagnostics, covering ML integration for spectral feature extraction, disease classification, and biomarker discovery from biological specimens.
+
 - **[Peptide-based drug design using generative AI.](https://pubmed.ncbi.nlm.nih.gov/41376388/)**
 	- Methodology: Deep learning, Neural networks
 	- Published: 2026Jan13
@@ -13807,6 +13950,11 @@ A curated list of research papers on AI/ML applications in pharmacometrics and c
 - **[Pharmacogenomic and Drug Interactions Risk in Cardio-Oncology: A precision medicine perspective for India.](https://pubmed.ncbi.nlm.nih.gov/42586461/)**
 	- Published: 2026Aug12
 	- Summary: Narrative review on pharmacogenomic and drug-drug interactions in cardio-oncology with focus on precision medicine in India; no AI/ML methods used.
+
+- **[Pharmacogenomics in Cardiovascular Medicine: Advancing Precision Therapy Through Multi-omics and AI-driven Insights.](https://pubmed.ncbi.nlm.nih.gov/43155930/)**
+	- Methodology: Supervised learning, Deep learning, Feature selection
+	- Published: 2026Dec08
+	- Summary: Review of pharmacogenomics in cardiovascular medicine, exploring how multi-omics and AI/ML approaches enable precision therapy by tailoring drug treatments based on genetic and environmental factors.
 
 - **[Pharmacogenomics of risperidone in autism spectrum disorder: a minireview.](https://pubmed.ncbi.nlm.nih.gov/41737549/)**
 	- Methodology: Supervised learning
